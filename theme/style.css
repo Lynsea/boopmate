@@ -1680,6 +1680,86 @@ p {
   text-decoration: underline;
 }
 
+.prose-card h3 {
+  font-size: 17px;
+  margin-top: 20px;
+  margin-bottom: 8px;
+}
+
+.prose-card table,
+.spec-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 16px;
+  font-size: 14px;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+  overflow: hidden;
+  display: table;
+}
+
+.prose-card th,
+.prose-card td,
+.spec-table th,
+.spec-table td {
+  padding: 11px 14px;
+  text-align: left;
+  border-bottom: 1px solid var(--border);
+  color: var(--muted);
+  vertical-align: top;
+}
+
+.prose-card th,
+.spec-table th {
+  background: var(--surface-subtle);
+  color: var(--ink);
+  font-weight: 700;
+}
+
+.prose-card td strong,
+.spec-table td strong {
+  color: var(--ink);
+}
+
+.table-scroll {
+  overflow-x: auto;
+  margin-top: 14px;
+}
+
+.guide-card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+  padding: 22px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 12px;
+  transition: transform 0.16s ease, border-color 0.16s ease;
+}
+
+.guide-card:hover {
+  transform: translateY(-2px);
+  border-color: var(--accent);
+}
+
+.guide-card h3 {
+  font-size: 17px;
+  line-height: 1.35;
+}
+
+.guide-card p {
+  font-size: 14px;
+  color: var(--muted);
+  line-height: 1.6;
+}
+
+.guide-link {
+  font-size: 13px;
+  font-weight: 700;
+  color: var(--accent-deep);
+}
+
 .code-block {
   margin-top: 12px;
   padding: 14px 16px;

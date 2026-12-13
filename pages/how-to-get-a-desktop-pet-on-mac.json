@@ -1,0 +1,28 @@
+{
+  "path": "/how-to-get-a-desktop-pet-on-mac",
+  "kind": "page",
+  "title": "How to Get a Desktop Pet on Mac (Free Native Guide)",
+  "description": "Learn how to get a desktop pet on Mac in under 2 minutes. Free browser preview, native Apple Silicon DMG install, Input Monitoring, and MacBook Notch setup.",
+  "status": "ready",
+  "content": {
+    "faq": [
+      {
+        "q": "Is BoopMate free to install on macOS?",
+        "a": "Yes. The free macOS DMG includes 7 sculpted 3D companions permanently, 12 starter accessories, Classic Sandwood Wooden Fish, Creamy Thock audio, and a 7-day no-card Pro trial."
+      },
+      {
+        "q": "Which Macs support BoopMate v2.4.1?",
+        "a": "BoopMate v2.4.1 is compiled natively for Apple Silicon Macs (M1, M2, M3, and M4) running macOS 12.0 Monterey or newer."
+      },
+      {
+        "q": "How do I put a desktop pet on my MacBook Notch?",
+        "a": "Open BoopMate's quick overlay menu or Studio settings and select Notch Dock mode. Your 3D companion snaps neatly beneath the MacBook camera housing without covering app toolbars."
+      },
+      {
+        "q": "What if my pet does not react when I type in other apps?",
+        "a": "Open System Settings -> Privacy & Security -> Input Monitoring, make sure BoopMate is toggled on, and restart BoopMate once so macOS applies the permission."
+      }
+    ]
+  },
+  "body": "Wondering **how to get a desktop pet on Mac** without bogging down your MacBook or messing with shady unsigned extensions? You can put a live, real-time 3D Apple Metal companion on your macOS desktop in under two minutes—for free, with zero account required.\n\nBelow is the complete step-by-step walkthrough, from testing companions directly in your browser to installing the native Apple Silicon app and docking it neatly under your MacBook Notch.\n\n## Step 1: Try All 16 3D Desktop Pets Live in Your Browser (Optional, 10 Seconds)\n\nBefore downloading anything, you can audition every companion directly in Safari or Chrome on [boopmate.com/#studio](/#studio):\n\n- Switch freely across all 16 sculpted 3D species—including **Chill Capybara**, **Sakura Bunny**, **Kawaii Axolotl**, **Starlight Unicorn**, and **Cozy Koala**.\n- Type on your physical keyboard to watch live 61-key paw sync in real time.\n- Drag the 3D stage to spin 360 degrees, click the pet's head to boop, tap the 3D Wooden Fish, or test the **AI One-Sentence Pet Creator**.\n\n## Step 2: Download the Free Native macOS Installer\n\n1. Visit the official [BoopMate macOS Download page](/download).\n2. Click **Download DMG Installer** to get `BoopMate-2.4.1-macOS-arm64.dmg` (`16.7 MB`, built natively for Apple Silicon M1/M2/M3/M4 on macOS 12.0+).\n3. *(Optional integrity check)* Run `shasum -a 256 ~/Downloads/BoopMate-2.4.1-macOS-arm64.dmg` in Terminal and confirm it matches the published SHA-256 checksum on `/download`.\n4. Double-click the downloaded `.dmg` file and drag **BoopMate.app** into your **Applications** folder.\n\n## Step 3: First Launch & macOS Gatekeeper Approval\n\nBecause BoopMate is distributed directly as a standalone indie macOS release, macOS Gatekeeper may ask you to confirm launching it the first time:\n\n1. Open **BoopMate** from your **Applications** folder (not directly from inside the mounted DMG).\n2. If macOS displays a verification prompt, click **Done**.\n3. Open **System Settings → Privacy & Security**, scroll to the Security section, and click **Open Anyway** next to BoopMate.\n4. Confirm with Touch ID or your Mac password—macOS remembers your choice permanently.\n\n## Step 4: Enable Live Typing Sync (Local Input Monitoring)\n\nOn first launch, BoopMate opens a clean guided setup card so your companion can react to keystrokes across Cursor, VS Code, Notion, Slack, and Safari:\n\n1. Click **Open Input Monitoring Settings** inside BoopMate (or navigate manually to **System Settings → Privacy & Security → Input Monitoring**).\n2. Toggle the switch beside **BoopMate** to **On**.\n3. If macOS prompts to quit and reopen BoopMate, click **Quit & Reopen**.\n\nOnce enabled, every key press animates your pet's matching 3D keycap locally in RAM—zero typed text is ever logged or uploaded. Read more about [how real-time typing sync works](/desktop-pet-that-types-with-you).\n\n## Step 5: Customize Position, Notch Docking & Meeting Privacy\n\nNow make your desktop pet fit your exact Mac workflow:\n\n- **Corner Anchor or MacBook Notch Dock:** Place your companion in the bottom-right corner beside your editor, or toggle **Notch Dock** so it perches cleanly beneath the MacBook camera housing.\n- **Zoom & Fullscreen Auto-Hide:** Keep **Meeting Auto-Hide** enabled so your companion disappears automatically during Zoom calls, screen shares, and fullscreen movies.\n- **Pick Your Starter Companion & Sound:** Start with any of the 7 free permanent pets (Cream Cat, Sakura Bunny, Cinnamon Puppy, Milk-Tea Calico, Chill Capybara, Honey Bear, Cozy Koala), pair Creamy Thock ASMR audio, and unlock accessories by earning Fish Coins as you type.\n- **Try Pro Free for 7 Days:** Open BoopMate Studio → **Pro Membership** to start an in-app 7-day Pro trial (no credit card required), or view permanent Monthly, Yearly, and Lifetime options on [BoopMate Pricing](/pricing).\n\nStill deciding between native 3D companions, Shimeji, and browser overlays? Check our side-by-side [Best Desktop Pets for Mac (2026) guide](/best-desktop-pets-for-mac).\n"
+}

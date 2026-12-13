@@ -150,8 +150,8 @@ def build_home_markup() -> str:
   <div class="container hero-grid">
     <div class="hero-copy">
       <span class="eyebrow" data-i18n="hero.eyebrow">MACOS 12+ · APPLE METAL 3D</span>
-      <h1 data-i18n="hero.title">Your 3D desk pet that types with you</h1>
-      <p class="hero-sub" data-i18n="hero.sub">Sixteen sculpted Metal 3D companions, live 61-key mechanical sync, 3D Wooden Fish, ASMR key packs, and AI Pet Creator in one native Mac app.</p>
+      <h1 data-i18n="hero.title">Your 3D desktop pet for macOS that types with you</h1>
+      <p class="hero-sub" data-i18n="hero.sub">Sixteen sculpted Apple Metal 3D desktop pets, live 61-key mechanical sync, 3D Wooden Fish, ASMR key packs, and AI Pet Creator in one native Mac app.</p>
       <div class="hero-cta-row">
         <a href="{DMG_URL}" class="btn btn-primary" data-i18n="hero.cta.download">Download for Mac (v{VERSION})</a>
         <a href="#studio" class="btn btn-secondary" data-i18n="hero.cta.studio">Try Live 3D Studio</a>
@@ -351,7 +351,7 @@ def build_home_markup() -> str:
 
         <div class="panel-body" data-panel-pane="ai" hidden>
           <div class="ai-prompt-box">
-            <label for="bm-ai-input" class="ctrl-label">Describe your dream 3D desk pet (EN or 中文)</label>
+            <label for="bm-ai-input" class="ctrl-label">Describe your dream 3D desktop pet (EN or 中文)</label>
             <input id="bm-ai-input" class="text-input" type="text" placeholder="e.g. Chill Capybara with lucky tangerine and matcha desk">
             <button type="button" id="bm-ai-run" class="btn btn-primary btn-sm">Assemble Live 3D Pet</button>
             <div id="bm-ai-status" class="ai-status" hidden></div>
@@ -497,7 +497,7 @@ def build_home_markup() -> str:
       <article class="bento-cell bento-rose">
         <div>
           <h3>AI One-Sentence Pet Creator &amp; 36,000+ DNA Combos</h3>
-          <p style="margin-top:10px;font-size:15px;color:var(--muted);">Describe any desk companion in plain words and watch Apple Metal assemble ears, markings, eyes, keyboard, and props live. Works offline with the local parser or BYOK via OpenAI, DeepSeek, OpenRouter, and local Ollama.</p>
+          <p style="margin-top:10px;font-size:15px;color:var(--muted);">Describe any desktop pet in plain words and watch Apple Metal assemble ears, markings, eyes, keyboard, and props live. Works offline with the local parser or BYOK via OpenAI, DeepSeek, OpenRouter, and local Ollama.</p>
         </div>
         <div class="tag-row">
           <span class="mono-tag">Offline Local AI</span>
@@ -578,11 +578,41 @@ def build_home_markup() -> str:
 
 <section class="section section-surface">
   <div class="container">
-    <div class="section-head-row">
+    <div class="section-head">
+      <span class="eyebrow">MACOS DESKTOP PET GUIDES</span>
+      <h2>Explore desktop pets for Mac</h2>
+      <p class="lead">Compare native Apple Metal 3D desktop pets against browser widgets, learn how real-time keystroke sync works privately, or install your first Mac desktop pet in two minutes.</p>
+    </div>
+
+    <div class="compare-grid">
+      <a href="/best-desktop-pets-for-mac" class="guide-card">
+        <div>
+          <h3>Best Desktop Pets for Mac (2026)</h3>
+          <p style="margin-top:8px;">Native Apple Metal 3D vs browser overlays, Shimeji, and notch pets compared on CPU overhead, privacy, and live keyboard sync.</p>
+        </div>
+        <span class="guide-link">Read comparison &rarr;</span>
+      </a>
+      <a href="/desktop-pet-that-types-with-you" class="guide-card">
+        <div>
+          <h3>Desktop Pet That Types With You</h3>
+          <p style="margin-top:8px;">How real-time 61-key ANSI sync, Flow Fever, ASMR switch audio, and local macOS Input Monitoring work with zero keylogging.</p>
+        </div>
+        <span class="guide-link">See how typing sync works &rarr;</span>
+      </a>
+      <a href="/how-to-get-a-desktop-pet-on-mac" class="guide-card">
+        <div>
+          <h3>How to Get a Desktop Pet on Mac</h3>
+          <p style="margin-top:8px;">Step-by-step free setup for Apple Silicon Macs: live WebGL2 preview, DMG install, Gatekeeper approval, and Notch docking.</p>
+        </div>
+        <span class="guide-link">Open setup guide &rarr;</span>
+      </a>
+    </div>
+
+    <div class="section-head-row" style="margin-top:56px;padding-top:40px;border-top:1px solid var(--border);">
       <div class="section-head">
         <span class="eyebrow">FREE TO START · PRO LICENSE</span>
         <h2>Start free on Mac, upgrade to Pro anytime</h2>
-        <p class="lead">Download BoopMate v{VERSION} free with 7 sculpted 3D companions and a full 7-day no-card Pro trial inside the app. Ready to keep everything? Unlock Pro with Monthly, Yearly, or one-time Lifetime licensing.</p>
+        <p class="lead">Download BoopMate v{VERSION} free — a native 3D desktop pet for macOS with 7 sculpted companions and a full 7-day no-card Pro trial inside the app. Ready to keep everything? Unlock Pro with Monthly, Yearly, or one-time Lifetime licensing.</p>
       </div>
       <div class="hero-cta-row">
         <a href="{DMG_URL}" class="btn btn-primary">Download Mac DMG (Free)</a>
@@ -599,8 +629,8 @@ def build_pricing_markup() -> str:
 <section class="page-hero">
   <div class="container">
     <span class="eyebrow">BOOPMATE PRO LICENSING</span>
-    <h1 style="margin-top:10px;">Simple pricing for your Mac desk</h1>
-    <p class="lead" style="margin-top:12px;">Download BoopMate free with 7 sculpted 3D companions and a 7-day in-app Pro trial. Purchase a Pro license below to receive your instant BOOP-PRO activation key.</p>
+    <h1 style="margin-top:10px;">BoopMate Pricing — Desktop Pet for macOS</h1>
+    <p class="lead" style="margin-top:12px;">Download BoopMate free with 7 sculpted 3D desktop pets and a 7-day in-app Pro trial. Purchase a Pro license below to receive your instant BOOP-PRO activation key.</p>
 
     <div data-gf-if-paid hidden class="notice-banner notice-success">
       <strong>Payment confirmed!</strong> Your verified BoopMate Pro license key is ready below. Copy and paste it into BoopMate → Pro Membership → Activate.
@@ -792,8 +822,122 @@ def build_download_markup() -> str:
       </ul>
       <div style="margin-top:24px;padding-top:20px;border-top:1px solid var(--border);">
         <h3>Want to try before downloading?</h3>
-        <p style="margin-top:8px;font-size:14px;color:var(--muted);">Test all 16 sculpted 3D companions, keyboard sync, Wooden Fish, and AI Pet Creator directly in your browser.</p>
+        <p style="margin-top:8px;font-size:14px;color:var(--muted);">Test all 16 sculpted 3D desktop pets, keyboard sync, Wooden Fish, and AI Pet Creator directly in your browser.</p>
         <a href="/#studio" class="btn btn-secondary" style="margin-top:14px;width:100%;">Open Live WebGL2 3D Studio</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section section-tint">
+  <div class="container">
+    <div class="download-hero-grid">
+      <div class="card">
+        <h2>macOS System Requirements</h2>
+        <p style="margin-top:8px;font-size:14px;color:var(--muted);">BoopMate is compiled directly to native Apple Silicon machine code with Rust, GPUI, and Apple Metal shaders so your desktop pet feels effortless even beside Xcode, Cursor, or Figma.</p>
+        <div class="table-scroll">
+          <table class="spec-table">
+            <thead>
+              <tr>
+                <th>Requirement</th>
+                <th>Specification</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>Mac Hardware</strong></td>
+                <td>Apple Silicon Mac (M1, M2, M3, M4 series — arm64 native)</td>
+              </tr>
+              <tr>
+                <td><strong>macOS Version</strong></td>
+                <td>macOS 12.0 Monterey, macOS 13 Ventura, macOS 14 Sonoma, or macOS 15 Sequoia</td>
+              </tr>
+              <tr>
+                <td><strong>Installer Size</strong></td>
+                <td>16.7 MB DMG (17,527,977 bytes); ~42 MB installed in /Applications</td>
+              </tr>
+              <tr>
+                <td><strong>Graphics Engine</strong></td>
+                <td>Native Apple Metal SDF raymarching (adaptive 60 FPS active / 24 FPS idle)</td>
+              </tr>
+              <tr>
+                <td><strong>Permissions</strong></td>
+                <td>Optional Input Monitoring for global 61-key typing sync across apps (100% local memory)</td>
+              </tr>
+              <tr>
+                <td><strong>Network &amp; Privacy</strong></td>
+                <td>Works completely offline; zero keystrokes or text ever uploaded</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <h3 style="margin-top:26px;">macOS Gatekeeper &amp; First-Launch Unlock</h3>
+        <p style="margin-top:8px;font-size:14px;color:var(--muted);">If macOS shows a Gatekeeper notice when opening an indie DMG downloaded outside the Mac App Store, you can approve BoopMate safely in four quick steps:</p>
+        <ol style="margin-top:10px;padding-left:20px;display:flex;flex-direction:column;gap:8px;font-size:14px;color:var(--muted);">
+          <li><strong style="color:var(--ink);">Verify checksum (optional):</strong> Run <code style="font-family:var(--font-mono);">shasum -a 256 ~/Downloads/BoopMate-{VERSION}-macOS-arm64.dmg</code> in Terminal and confirm it matches the SHA-256 checksum above.</li>
+          <li><strong style="color:var(--ink);">Move to Applications first:</strong> Drag <strong>BoopMate.app</strong> out of the mounted DMG into <code style="font-family:var(--font-mono);">/Applications</code> before launching.</li>
+          <li><strong style="color:var(--ink);">Approve in Privacy &amp; Security:</strong> If macOS blocks the first open, click <strong>Done</strong>, open <strong>System Settings → Privacy &amp; Security</strong>, scroll down to the BoopMate notice, and click <strong>Open Anyway</strong>.</li>
+          <li><strong style="color:var(--ink);">Enable Input Monitoring:</strong> Inside BoopMate's guided onboarding card, toggle <strong>BoopMate</strong> on under <strong>Privacy &amp; Security → Input Monitoring</strong> so your 3D desktop pet types live with every app.</li>
+        </ol>
+      </div>
+
+      <div class="card">
+        <h2>Native Mac App vs Browser WebGL2 Demo</h2>
+        <p style="margin-top:8px;font-size:14px;color:var(--muted);">The interactive WebGL2 sandbox on <a href="/#studio" style="color:var(--accent-deep);font-weight:700;text-decoration:underline;">boopmate.com</a> runs the same 3D companion shaders, while the native macOS desktop pet app adds full OS-level integration:</p>
+        <div class="table-scroll">
+          <table class="spec-table">
+            <thead>
+              <tr>
+                <th>Capability</th>
+                <th>Browser Demo</th>
+                <th>macOS App</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>16 Sculpted 3D Pets</strong></td>
+                <td>All 16 previewable</td>
+                <td>7 Free + 9 Pro</td>
+              </tr>
+              <tr>
+                <td><strong>Global Typing Sync</strong></td>
+                <td>Inside browser tab</td>
+                <td>Every Mac app</td>
+              </tr>
+              <tr>
+                <td><strong>MacBook Notch Dock</strong></td>
+                <td>Simulated preview</td>
+                <td>Native floating overlay</td>
+              </tr>
+              <tr>
+                <td><strong>Zoom / Fullscreen Hide</strong></td>
+                <td>Simulated toggle</td>
+                <td>Automatic OS detection</td>
+              </tr>
+              <tr>
+                <td><strong>Daily PNG Reports</strong></td>
+                <td>Sample gallery</td>
+                <td>Real local daily stats</td>
+              </tr>
+              <tr>
+                <td><strong>Offline License Key</strong></td>
+                <td>Web checkout</td>
+                <td>Offline BOOP-PRO activation</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <h3 style="margin-top:26px;">Updating &amp; Clean Uninstall</h3>
+        <p style="margin-top:8px;font-size:14px;color:var(--muted);"><strong style="color:var(--ink);">Upgrading from an older version:</strong> Quit BoopMate from the menu bar, mount the new DMG, and drag <strong>BoopMate.app</strong> into <code style="font-family:var(--font-mono);">/Applications</code> choosing <strong>Replace</strong>. Your Fish Coins, unlocked accessories, custom AI pets, and active <code style="font-family:var(--font-mono);">BOOP-PRO</code> license are stored locally in your user profile and carry over automatically.</p>
+        <p style="margin-top:10px;font-size:14px;color:var(--muted);"><strong style="color:var(--ink);">Clean uninstall:</strong> Quit BoopMate, move <code style="font-family:var(--font-mono);">/Applications/BoopMate.app</code> to Trash, remove BoopMate from <strong>System Settings → Privacy &amp; Security → Input Monitoring</strong>, and optionally delete <code style="font-family:var(--font-mono);">~/Library/Application Support/BoopMate</code>.</p>
+
+        <div style="margin-top:22px;padding-top:18px;border-top:1px solid var(--border);display:flex;flex-wrap:wrap;gap:10px;">
+          <a href="/how-to-get-a-desktop-pet-on-mac" class="btn btn-ghost btn-sm">Full Mac Setup Guide</a>
+          <a href="/desktop-pet-that-types-with-you" class="btn btn-ghost btn-sm">How Typing Sync Works</a>
+          <a href="/best-desktop-pets-for-mac" class="btn btn-ghost btn-sm">Compare Mac Desktop Pets</a>
+        </div>
       </div>
     </div>
   </div>
@@ -867,8 +1011,8 @@ def build_pages_data():
         {
             "path": "/",
             "kind": "page",
-            "title": "BoopMate — Real-Time Apple Metal 3D Desk Pets for macOS",
-            "description": "Try 16 sculpted 3D desk pets live in WebGL2 or download BoopMate for macOS with 61-key sync, 3D Wooden Fish, ASMR sounds, and AI Pet Creator.",
+            "title": "BoopMate — Real-Time Apple Metal 3D Desktop Pets for macOS",
+            "description": "Try 16 sculpted 3D desktop pets live in WebGL2 or download BoopMate for macOS with 61-key sync, 3D Wooden Fish, ASMR sounds, and AI Pet Creator.",
             "status": "ready",
             "content": {
                 "markup": build_home_markup(),
@@ -937,11 +1081,233 @@ def build_pages_data():
                     },
                     {
                         "q": "Why does BoopMate ask for macOS Input Monitoring permission?",
-                        "a": "macOS requires Input Monitoring permission so desktop companions can react to keystrokes across apps. BoopMate uses this strictly in local memory and never logs or transmits typed text."
+                        "a": "macOS requires Input Monitoring permission so desktop pets can react to keystrokes across apps. BoopMate uses this strictly in local memory and never logs or transmits typed text."
+                    },
+                    {
+                        "q": "What if macOS Gatekeeper asks to confirm opening BoopMate?",
+                        "a": "Move BoopMate.app into Applications first, then open System Settings -> Privacy & Security and click Open Anyway next to the BoopMate notice. You can also verify the DMG with the SHA-256 checksum on this page."
+                    },
+                    {
+                        "q": "Will updating to v2.4.1 erase my Fish Coins or Pro license?",
+                        "a": "No. Replacing BoopMate.app in /Applications preserves your local user settings, Fish Coins, unlocked 3D gear, AI Creator slots, and activated BOOP-PRO license key."
                     }
                 ]
             },
             "body": ""
+        },
+        {
+            "path": "/best-desktop-pets-for-mac",
+            "kind": "page",
+            "title": "Best Desktop Pets for Mac (2026): Native 3D vs Web Apps",
+            "description": "Compare the best desktop pets for Mac in 2026: native Apple Metal 3D companions vs Shimeji, Notchy, and browser pets by CPU usage, privacy, and typing sync.",
+            "status": "ready",
+            "content": {
+                "faq": [
+                    {
+                        "q": "What is the best desktop pet for Mac with real keyboard typing animation?",
+                        "a": "BoopMate is purpose-built for Apple Silicon Macs using Rust and Apple Metal 3D shaders, mapping all 61 ANSI mechanical keys in real time rather than looping a generic two-frame sprite."
+                    },
+                    {
+                        "q": "Are desktop pets safe to run on macOS?",
+                        "a": "Look for native apps that process Input Monitoring strictly in local memory with zero cloud keystroke upload. BoopMate runs 100% locally and includes SHA-256 verified DMG releases."
+                    },
+                    {
+                        "q": "Do Mac desktop pets drain MacBook battery?",
+                        "a": "Browser-wrapped or Electron desktop pets often keep a full Chromium renderer awake. Native Apple Metal apps like BoopMate step down to 24 FPS idle pacing automatically to protect battery life."
+                    },
+                    {
+                        "q": "Can I try a 3D Mac desktop pet before installing anything?",
+                        "a": "Yes. You can test all 16 sculpted 3D companions live in WebGL2 on boopmate.com/#studio with your real keyboard before downloading the free macOS DMG."
+                    }
+                ]
+            },
+            "body": """Choosing the best **desktop pet for Mac** in 2026 comes down to three practical questions: does it stay responsive while you work, does it respect your battery and privacy, and does it feel alive beyond a looping GIF? Over the past year, macOS desktop pets have split into four distinct categories: native Apple Metal 3D companions, MacBook Notch mini-pets, classic 2D Shimeji walkers, and browser-based overlays.
+
+Below is an honest breakdown of how each style performs on Apple Silicon Macs (M1, M2, M3, and M4), so you can pick the right companion for coding, writing, or studying.
+
+## Side-by-Side Comparison of Mac Desktop Pet Styles
+
+| Option / Category | Rendering Engine | Real 61-Key Typing Sync | Offline Privacy | MacBook Notch & Zoom Hide | Pricing Model |
+| --- | --- | --- | --- | --- | --- |
+| **BoopMate** (Native 3D) | Rust + GPUI + Apple Metal SDF | Yes — full 61-key ANSI + mouse | 100% local memory, zero keylogs | Native Notch dock + auto-hide | Free (7 pets) / Pro from $3.99 |
+| **Notch-Only Mini Pets** | SwiftUI / 2D SpriteKit | Limited or none | Usually local | Lives inside Notch only | Free or $4–$10 one-time |
+| **Classic 2D Shimeji** | Java / Electron ports | No (walks & climbs windows) | Varies by port | Manual pause required | Free / community packs |
+| **Browser / Web Tab Pets** | HTML Canvas inside Chrome/Safari | Only inside the browser tab | Depends on site | Cannot float over VS Code or Slack | Free / ad-supported |
+| **2D Bongo Cat Clones** | Electron or Live2D runtime | Basic left/right paw swap | Check network calls | Rarely detects Zoom meetings | Free or paid DLC |
+
+## Why Native Apple Metal Matters on macOS
+
+Many desktop pet apps look charming for five minutes until Activity Monitor reveals 400 MB of Electron RAM or constant GPU wakeups that drain a MacBook Air during a coffee-shop session.
+
+**BoopMate** was engineered specifically to solve that tradeoff. Instead of embedding Chromium or heavy third-party skeletal runtimes, BoopMate compiles to a **16.7 MB native Apple Silicon binary** (`BoopMate-2.4.1-macOS-arm64.dmg`) powered directly by **Apple Metal** signed-distance-field (SDF) 3D rendering.
+
+- **Adaptive frame pacing:** Runs smoothly at **60 FPS** while you type, click, or boop your companion, then steps down gracefully to **24 FPS idle pacing** when your hands leave the keyboard.
+- **Sixteen sculpted 3D species:** Includes 7 free permanent companions (Cream Cat, Sakura Bunny, Cinnamon Puppy, Milk-Tea Calico, Chill Capybara, Honey Bear, Cozy Koala) and 9 Pro companions (Shiba Inu, Matcha Panda, Sakura Fox, Dream Bot, Red Panda, Snow Penguin, Cloud Lamb, Starlight Unicorn, Kawaii Axolotl).
+- **Meeting-aware focus:** Automatically hides when you enter Zoom calls or fullscreen video playback, and docks neatly beneath the MacBook Notch whenever you want maximum screen space.
+
+## What to Look for Before Installing Any Mac Desktop Pet
+
+### 1. Real Input Synchronization vs Fake Loops
+Classic desktop walkers wander across windows independently of what you are doing, which can quickly become distracting during deep work. A **typing desktop pet** mirrors your real cadence—tapping the exact key zone you press, triggering celebratory Flow Fever streaks when your WPM climbs, and sitting calmly when you pause to think. Learn more in our deep dive on [how a desktop pet that types with you works](/desktop-pet-that-types-with-you).
+
+### 2. Verifiable Local Privacy
+Any macOS desktop pet that animates across Cursor, Xcode, Notion, or Slack requires macOS **Input Monitoring** permission. Never grant that permission to closed cloud-synced apps with vague privacy policies. BoopMate handles every key event strictly in volatile local memory to drive 3D paws and aggregate daily tap counts—zero typed characters or passwords ever leave your Mac. See the full [BoopMate Privacy Policy](/privacy).
+
+### 3. Rituals That Actually Help You Focus
+The best desktop companions combine delight with gentle focus habits. BoopMate pairs its 3D figurine with an articulated **3D Wooden Fish** (tapping for `+1 Karma` or `Bug -1`), five local **ASMR mechanical switch sound packs** (Creamy Thock, Mahjong Tile, Bubble Pop, Kalimba, Vintage Typewriter), a Study-With-Me Pomodoro timer, four offline ambient soundscapes, and shareable 1200×760 Daily Report Cards.
+
+## Try Live in Your Browser Before Installing
+
+You do not need to guess how a 3D desktop pet feels on your screen. Open the [live WebGL2 3D studio on boopmate.com](/#studio) right now—it runs a real GPU shader port of all 16 BoopMate characters, live physical keyboard sync, 360-degree drag-to-orbit, 3D Wooden Fish, and the AI One-Sentence Pet Creator with zero download required.
+
+Ready to put a real native companion on your Mac? Follow our 2-minute [How to Get a Desktop Pet on Mac guide](/how-to-get-a-desktop-pet-on-mac), grab the free [macOS Apple Silicon DMG installer](/download), or compare Free vs Pro licenses on [BoopMate Pricing](/pricing).
+"""
+        },
+        {
+            "path": "/desktop-pet-that-types-with-you",
+            "kind": "page",
+            "title": "Desktop Pet That Types With You on Mac — 3D Bongo Cat",
+            "description": "Meet BoopMate, a 3D desktop pet that types with you on macOS. Real-time 61-key sync, Apple Metal graphics, ASMR key sounds, and local-only privacy.",
+            "status": "ready",
+            "content": {
+                "faq": [
+                    {
+                        "q": "How is BoopMate different from classic 2D Bongo Cat?",
+                        "a": "Instead of alternating two flat left/right paw images, BoopMate renders a live 3D Apple Metal figurine with a full 61-key ANSI mechanical keyboard, mouse hand tracking, 360-degree orbit, accessories, and Flow Fever effects."
+                    },
+                    {
+                        "q": "Does a desktop pet that types with you record my passwords?",
+                        "a": "BoopMate never logs, saves, or uploads typed characters. macOS Input Monitoring events are converted strictly in volatile local RAM into 3D paw target coordinates and aggregate daily tap counters."
+                    },
+                    {
+                        "q": "Does typing sync work in VS Code, Cursor, Notion, and Safari?",
+                        "a": "Yes. Once you grant macOS Input Monitoring permission inside the native BoopMate app, your 3D pet reacts smoothly across every macOS application—and automatically hides during Zoom meetings."
+                    },
+                    {
+                        "q": "Can I mute the ASMR mechanical keyboard sounds while keeping visual typing sync?",
+                        "a": "Yes. Audio is completely independent from 3D paw animation. You can mute key sounds anytime or switch between Creamy Thock, Mahjong Tile, Bubble Pop, Kalimba, and Typewriter packs."
+                    }
+                ]
+            },
+            "body": """If you fell in love with the original **Bongo Cat** meme while coding, writing essays, or streaming, you already know the magic of a **desktop pet that types with you**. Every keystroke gets a tiny, joyful physical response in the corner of your screen—turning long solo work sessions into something rhythmic and oddly calming.
+
+**BoopMate** takes that concept from a flat 2-frame 2D GIF into a real-time **Apple Metal 3D desktop pet for macOS**, complete with a 61-key ANSI mechanical keyboard, wireless mouse sync, tactile ASMR sound packs, and an optional 3D Wooden Fish focus ritual.
+
+## How Real-Time 61-Key Sync Works in BoopMate
+
+Most Bongo Cat clones map every single key on your keyboard to just two static frames: left paw down or right paw down. BoopMate builds a true miniature 3D desk scene inside its GPU shader:
+
+1. **Exact ANSI key mapping:** Every key from `Esc` and `1–0` across `QWERTY`, `ASDF`, `ZXCV`, and `Space` maps to its physical 3D keycap coordinate on your companion's desk keyboard.
+2. **Smooth inverse-style paw targeting:** Left-hand keys animate your pet's left paw directly toward that keycap while the corresponding 3D key physically depresses and glows. Right-hand keys animate the right paw—or smoothly shift to the wireless mouse whenever you move and click.
+3. **Combo & Flow Fever momentum:** Hit a rapid typing streak (`12+` combo or `78+` WPM) and your companion enters **Flow Fever**—lighting up its eyes, accelerating its upbeat head bob, and rewarding your focus with Fish Coins you can spend in the blind-box 3D wardrobe.
+4. **Eye tracking & head boops:** Move your cursor across your workspace and your pet's glossy eyes follow naturally. Click its head anytime for a gentle pat, happy bounce, purr, or 360-degree barrel roll trick.
+
+## Five Local ASMR Mechanical Key Sound Packs
+
+Even if you type on a quiet MacBook butterfly or scissor keyboard, BoopMate's low-latency local audio engine can pair every real keystroke with studio-crafted acoustic feedback:
+
+- **Creamy Thock (Free):** Deep, cushioned linear mechanical switch thock tuned for long coding sessions.
+- **Mahjong Tile (Pro):** Crisp ivory tile clacks with warm midrange resonance.
+- **Bubble Pop (Pro):** Light, playful studio pops ideal for journaling and chat.
+- **Kalimba (Pro):** Pentatonic wooden thumb-piano notes that turn typing bursts into gentle melodies.
+- **Vintage Typewriter (Pro):** Classic mechanical carriage clicks without waking the whole room.
+
+Prefer total silence in an office or library? Toggle audio off with one click—your 3D companion keeps typing silently at 60 FPS.
+
+## Privacy Architecture: Why Local-Only Input Monitoring Matters
+
+To let a **desktop pet type with you** inside Cursor, Xcode, Obsidian, Google Docs, or Terminal, macOS requires **Input Monitoring** permission. That permission is powerful, which is why BoopMate enforces a strict local-only architecture:
+
+- **Volatile memory only:** Key press events are translated immediately into a 61-key visual coordinate bitmask and an aggregate daily count (for example, `4,820 taps today`).
+- **Zero text buffers, zero network sync:** BoopMate does not reconstruct words, does not inspect clipboard contents, and never transmits keystroke telemetry to any server.
+- **Native Rust + Apple Metal binary:** No hidden browser telemetry scripts or third-party ad SDKs.
+
+## Pairing Typing Sync With the 3D Wooden Fish & Daily Reports
+
+When a tricky bug stalls your momentum, tap the sculpted **3D Wooden Fish** right beside your pet's keyboard (available in Classic Sandwood, Rose Quartz, Imperial Jade, and 24K Cyber Gold) to swing the articulated 3D mallet and pop floating `+1 Karma` or `Bug -1` badges. At the end of the day, BoopMate compiles your total taps, peak WPM, Wooden Fish karma, and top active Mac apps into a crisp **1200×760 Daily Report PNG** you can save or share.
+
+## Test Live Keyboard Sync Right Now
+
+Want to feel the 61-key sync before installing? Jump into the [live WebGL2 3D studio on boopmate.com](/#studio), make sure **Live Keyboard On** is active, and type a sentence on your physical keyboard—watch Chill Capybara, Kawaii Axolotl, or Starlight Unicorn mirror every key live on your GPU.
+
+When you are ready for system-wide macOS typing sync across all your apps, grab the free [BoopMate v2.4.1 macOS DMG](/download), read our [2-minute Mac setup guide](/how-to-get-a-desktop-pet-on-mac), or explore how BoopMate stacks up in our [Best Desktop Pets for Mac (2026) comparison](/best-desktop-pets-for-mac).
+"""
+        },
+        {
+            "path": "/how-to-get-a-desktop-pet-on-mac",
+            "kind": "page",
+            "title": "How to Get a Desktop Pet on Mac (Free Native Guide)",
+            "description": "Learn how to get a desktop pet on Mac in under 2 minutes. Free browser preview, native Apple Silicon DMG install, Input Monitoring, and MacBook Notch setup.",
+            "status": "ready",
+            "content": {
+                "faq": [
+                    {
+                        "q": "Is BoopMate free to install on macOS?",
+                        "a": "Yes. The free macOS DMG includes 7 sculpted 3D companions permanently, 12 starter accessories, Classic Sandwood Wooden Fish, Creamy Thock audio, and a 7-day no-card Pro trial."
+                    },
+                    {
+                        "q": "Which Macs support BoopMate v2.4.1?",
+                        "a": "BoopMate v2.4.1 is compiled natively for Apple Silicon Macs (M1, M2, M3, and M4) running macOS 12.0 Monterey or newer."
+                    },
+                    {
+                        "q": "How do I put a desktop pet on my MacBook Notch?",
+                        "a": "Open BoopMate's quick overlay menu or Studio settings and select Notch Dock mode. Your 3D companion snaps neatly beneath the MacBook camera housing without covering app toolbars."
+                    },
+                    {
+                        "q": "What if my pet does not react when I type in other apps?",
+                        "a": "Open System Settings -> Privacy & Security -> Input Monitoring, make sure BoopMate is toggled on, and restart BoopMate once so macOS applies the permission."
+                    }
+                ]
+            },
+            "body": """Wondering **how to get a desktop pet on Mac** without bogging down your MacBook or messing with shady unsigned extensions? You can put a live, real-time 3D Apple Metal companion on your macOS desktop in under two minutes—for free, with zero account required.
+
+Below is the complete step-by-step walkthrough, from testing companions directly in your browser to installing the native Apple Silicon app and docking it neatly under your MacBook Notch.
+
+## Step 1: Try All 16 3D Desktop Pets Live in Your Browser (Optional, 10 Seconds)
+
+Before downloading anything, you can audition every companion directly in Safari or Chrome on [boopmate.com/#studio](/#studio):
+
+- Switch freely across all 16 sculpted 3D species—including **Chill Capybara**, **Sakura Bunny**, **Kawaii Axolotl**, **Starlight Unicorn**, and **Cozy Koala**.
+- Type on your physical keyboard to watch live 61-key paw sync in real time.
+- Drag the 3D stage to spin 360 degrees, click the pet's head to boop, tap the 3D Wooden Fish, or test the **AI One-Sentence Pet Creator**.
+
+## Step 2: Download the Free Native macOS Installer
+
+1. Visit the official [BoopMate macOS Download page](/download).
+2. Click **Download DMG Installer** to get `BoopMate-2.4.1-macOS-arm64.dmg` (`16.7 MB`, built natively for Apple Silicon M1/M2/M3/M4 on macOS 12.0+).
+3. *(Optional integrity check)* Run `shasum -a 256 ~/Downloads/BoopMate-2.4.1-macOS-arm64.dmg` in Terminal and confirm it matches the published SHA-256 checksum on `/download`.
+4. Double-click the downloaded `.dmg` file and drag **BoopMate.app** into your **Applications** folder.
+
+## Step 3: First Launch & macOS Gatekeeper Approval
+
+Because BoopMate is distributed directly as a standalone indie macOS release, macOS Gatekeeper may ask you to confirm launching it the first time:
+
+1. Open **BoopMate** from your **Applications** folder (not directly from inside the mounted DMG).
+2. If macOS displays a verification prompt, click **Done**.
+3. Open **System Settings → Privacy & Security**, scroll to the Security section, and click **Open Anyway** next to BoopMate.
+4. Confirm with Touch ID or your Mac password—macOS remembers your choice permanently.
+
+## Step 4: Enable Live Typing Sync (Local Input Monitoring)
+
+On first launch, BoopMate opens a clean guided setup card so your companion can react to keystrokes across Cursor, VS Code, Notion, Slack, and Safari:
+
+1. Click **Open Input Monitoring Settings** inside BoopMate (or navigate manually to **System Settings → Privacy & Security → Input Monitoring**).
+2. Toggle the switch beside **BoopMate** to **On**.
+3. If macOS prompts to quit and reopen BoopMate, click **Quit & Reopen**.
+
+Once enabled, every key press animates your pet's matching 3D keycap locally in RAM—zero typed text is ever logged or uploaded. Read more about [how real-time typing sync works](/desktop-pet-that-types-with-you).
+
+## Step 5: Customize Position, Notch Docking & Meeting Privacy
+
+Now make your desktop pet fit your exact Mac workflow:
+
+- **Corner Anchor or MacBook Notch Dock:** Place your companion in the bottom-right corner beside your editor, or toggle **Notch Dock** so it perches cleanly beneath the MacBook camera housing.
+- **Zoom & Fullscreen Auto-Hide:** Keep **Meeting Auto-Hide** enabled so your companion disappears automatically during Zoom calls, screen shares, and fullscreen movies.
+- **Pick Your Starter Companion & Sound:** Start with any of the 7 free permanent pets (Cream Cat, Sakura Bunny, Cinnamon Puppy, Milk-Tea Calico, Chill Capybara, Honey Bear, Cozy Koala), pair Creamy Thock ASMR audio, and unlock accessories by earning Fish Coins as you type.
+- **Try Pro Free for 7 Days:** Open BoopMate Studio → **Pro Membership** to start an in-app 7-day Pro trial (no credit card required), or view permanent Monthly, Yearly, and Lifetime options on [BoopMate Pricing](/pricing).
+
+Still deciding between native 3D companions, Shimeji, and browser overlays? Check our side-by-side [Best Desktop Pets for Mac (2026) guide](/best-desktop-pets-for-mac).
+"""
         },
         {
             "path": "/account",
@@ -1105,6 +1471,10 @@ def sync_all():
         "  - Lifetime Pro: $49.99 one-time payment forever (BOOP-LIFE-XXXX-XXXX).\n"
         "- Privacy: Native Rust + GPUI + Apple Metal app runs 100% locally with zero keystrokes uploaded; auto-hides in Zoom meetings and fullscreen video.\n"
         "- Support Contact: contact@boopmate.com (https://boopmate.com/contact).\n"
+        "- Guides & Comparisons:\n"
+        "  - Best Desktop Pets for Mac (2026): https://boopmate.com/best-desktop-pets-for-mac\n"
+        "  - Desktop Pet That Types With You on Mac: https://boopmate.com/desktop-pet-that-types-with-you\n"
+        "  - How to Get a Desktop Pet on Mac: https://boopmate.com/how-to-get-a-desktop-pet-on-mac\n"
     )
 
     site_settings = {
@@ -1171,11 +1541,11 @@ def sync_all():
         "comments": "off",
         "llms_txt_dates": True,
         "llms_txt_extra": llms_extra,
-        "not_found_description": "Page not found on BoopMate. Explore the live 3D desk pet studio or download BoopMate for macOS.",
+        "not_found_description": "Page not found on BoopMate. Explore the live 3D desktop pet studio or download BoopMate for macOS.",
         "pwa": {
             "name": "BoopMate",
             "short_name": "BoopMate",
-            "description": "Real-time Apple Metal 3D desk pets for macOS with 16 sculpted companions, 61-key sync, 3D Wooden Fish, and AI Pet Creator.",
+            "description": "Real-time Apple Metal 3D desktop pets for macOS with 16 sculpted companions, 61-key sync, 3D Wooden Fish, and AI Pet Creator.",
             "start_url": "/",
             "display": "standalone",
             "theme_color": "#D91664",
