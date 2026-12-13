@@ -1,0 +1,28 @@
+{
+  "path": "/boopmate-vs-bongo-cat",
+  "kind": "page",
+  "title": "BoopMate vs Bongo Cat vs Shimeji for Mac (2026)",
+  "description": "Compare BoopMate, Bongo Cat (Steam & GitHub), Shimejiko, OpenPets, and Paw-Paw for Mac on 3D graphics, typing sync, privacy, Notch support, and pricing.",
+  "status": "ready",
+  "content": {
+    "faq": [
+      {
+        "q": "Is BoopMate better than Bongo Cat on Mac?",
+        "a": "If you want a 100% free open-source 2D cat that runs on Intel and Apple Silicon Macs, GitHub Bongo Cat is a great starter. If you want native Apple Metal 3D characters, 61-key ANSI sync, MacBook Notch docking, Zoom auto-hide, ASMR packs, and a 3D Wooden Fish, BoopMate is built specifically for modern Apple Silicon Macs."
+      },
+      {
+        "q": "How does BoopMate compare to Shimeji or Shimejiko on macOS?",
+        "a": "Shimeji and Shimejiko excel at anime sprites that climb and walk across your screen. BoopMate focuses on a calm, distraction-free typing desk companion that stays anchored in your corner or MacBook Notch and reacts directly to your keyboard rhythm."
+      },
+      {
+        "q": "Does BoopMate require Steam to run like Steam Bongo Cat?",
+        "a": "No. BoopMate is a standalone 16.7 MB native macOS DMG download with no Steam launcher, no Electron wrapper, and no background store client."
+      },
+      {
+        "q": "Can I use BoopMate free like OpenPets or Paw-Paw?",
+        "a": "Yes. BoopMate Free includes 7 permanent sculpted 3D companions, 12 starter accessories, Creamy Thock audio, and Classic Sandwood Wooden Fish forever, plus a 7-day no-card Pro trial."
+      }
+    ]
+  },
+  "body": "Searching for a **Bongo Cat alternative for Mac** or trying to decide between **BoopMate, Bongo Cat, Shimejiko, OpenPets, and Paw-Paw**? Each app solves a slightly different Mac desktop pet itch. Rather than hyping a single pick for everyone, here is an objective feature-by-feature breakdown so you can choose the companion that fits your Mac hardware and daily workflow.\n\n## Head-to-Head Comparison: BoopMate vs Bongo Cat vs Shimejiko vs OpenPets\n\n| Feature | BoopMate (v2.4.1) | Bongo Cat (GitHub / Steam) | Shimejiko (macOS Shimeji) | OpenPets / Paw-Paw |\n| --- | --- | --- | --- | --- |\n| **Visual Style** | Real-time **Apple Metal 3D** SDF figurines (16 species) | Classic **2D** illustrated cat sprite | **2D** animated walking/climbing sprites | 2D / stylized cartoon sprites |\n| **Keyboard Reaction** | **Full 61-key ANSI** mechanical keycap + mouse sync | Left/right paw tap toggle | Trackpad & click interactions | Basic typing tap / ambient reactions |\n| **Standalone App?** | Yes (`16.7 MB` native Rust + Metal DMG) | GitHub standalone or Steam client required | Standalone Mac app | Standalone / web-inspired apps |\n| **Apple Silicon & Intel** | **Apple Silicon only** (M1/M2/M3/M4, macOS 12+) | Apple Silicon + Intel (varies by fork) | Apple Silicon + Intel | Varies by app |\n| **MacBook Notch Dock** | Native Notch docking + corner anchor | Window overlay | Walks on top of Notch & windows | Corner or Notch mode |\n| **Zoom & Fullscreen Hide** | **Automatic** meeting & fullscreen auto-hide | Manual hide/quit | Manual pause | Manual or partial |\n| **Built-in Focus Tools** | 3D Wooden Fish, 5 ASMR packs, Pomodoro, Tarot, PNG reports | Tap counter / Steam hats | Desktop playground | Companion care / cosmetic unlocks |\n| **Browser Live Try-Out** | Yes — full WebGL2 3D port on `boopmate.com` | No native WebGL2 3D preview | Screenshots / video | Limited preview |\n| **Pricing** | Free (7 pets) · Pro `$3.99` / `$24.99 yr` / `$49.99` lifetime | Free (open-source or Steam + item drops) | Free + `$5.99` one-time Pro | Free + optional upgrades |\n\n## When BoopMate Is the Best Choice\n\nChoose **BoopMate** if you use an **Apple Silicon Mac (M1–M4)** and want a desktop companion built for deep coding, writing, or study sessions rather than chaotic screen-wandering sprites:\n\n- **True 3D depth instead of flat 2D loops:** All 16 companions (from Chill Capybara with a Lucky Tangerine to Kawaii Axolotl and Starlight Unicorn) are rendered live in Apple Metal with 360-degree drag-to-orbit, dynamic shadows, and adaptive 60/24 FPS pacing.\n- **Exact 61-key typing feedback:** Watch paws strike the exact region of the miniature mechanical keyboard matching your physical typing, paired with optional Creamy Thock, Bubble Pop, Vintage Typewriter, Starlight Kalimba, or Zen Woodblock ASMR packs.\n- **Professional call safety:** You never have to panic-quit your desktop pet before sharing your screen on Zoom or presenting slides—BoopMate hides automatically during meetings and fullscreen video.\n- **No Steam or Electron overhead:** Direct `16.7 MB` DMG download with verified SHA-256 checksum and zero subscription lock-in (one-time Lifetime Pass available).\n\n## When Bongo Cat, Shimejiko, or OpenPets Might Fit Better\n\n- **Pick Open-Source GitHub Bongo Cat** if you are on an **older Intel Mac (x86_64)** or strictly require an open-source client binary you can compile yourself.\n- **Pick Shimejiko** if you specifically love anime mascots climbing window borders, falling with gravity, and multiplying across your desktop.\n- **Pick Steam Bongo Cat** if you enjoy Steam inventory drops and already keep Steam running in the background while gaming.\n\n## Try BoopMate Live Before Deciding\n\nYou can test BoopMate's real-time 3D engine against your own keyboard right now in the [browser WebGL2 studio](/#studio), inspect our full privacy and signing details on [Is BoopMate Safe on Mac?](/is-boopmate-safe), or download the free [macOS Apple Silicon installer](/download).\n"
+}

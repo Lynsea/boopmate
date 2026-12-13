@@ -592,6 +592,13 @@ def build_home_markup() -> str:
         </div>
         <span class="guide-link">Read comparison &rarr;</span>
       </a>
+      <a href="/boopmate-vs-bongo-cat" class="guide-card">
+        <div>
+          <h3>BoopMate vs Bongo Cat vs Shimeji</h3>
+          <p style="margin-top:8px;">Direct head-to-head comparison with Steam/GitHub Bongo Cat, Shimejiko, OpenPets, and Paw-Paw on macOS.</p>
+        </div>
+        <span class="guide-link">Compare side by side &rarr;</span>
+      </a>
       <a href="/desktop-pet-that-types-with-you" class="guide-card">
         <div>
           <h3>Desktop Pet That Types With You</h3>
@@ -605,6 +612,13 @@ def build_home_markup() -> str:
           <p style="margin-top:8px;">Step-by-step free setup for Apple Silicon Macs: live WebGL2 preview, DMG install, Gatekeeper approval, and Notch docking.</p>
         </div>
         <span class="guide-link">Open setup guide &rarr;</span>
+      </a>
+      <a href="/is-boopmate-safe" class="guide-card">
+        <div>
+          <h3>Is BoopMate Safe on Mac?</h3>
+          <p style="margin-top:8px;">Transparent breakdown of macOS Input Monitoring, password Secure Input, Gatekeeper, SHA-256 verification, and local privacy boundaries.</p>
+        </div>
+        <span class="guide-link">Read safety breakdown &rarr;</span>
       </a>
     </div>
 
@@ -1040,6 +1054,18 @@ def build_pages_data():
                     {
                         "q": "What is the difference between Yearly Pro and Lifetime Pro?",
                         "a": "Both unlock all 16 3D companions, 24 accessories, 6 Wooden Fish skins, 5 ASMR sound packs, 24 AI Creator slots, and 6 watermark-free report themes. Lifetime ($49.99 once) never renews."
+                    },
+                    {
+                        "q": "Does BoopMate support older Intel Macs or only Apple Silicon?",
+                        "a": "BoopMate v2.4.1 is built natively for Apple Silicon Macs (M1, M2, M3, M4 series, arm64) on macOS 12.0 or newer. Intel (x86_64) Macs are not supported in the v2.4.1 DMG, though Intel Mac users can still try the live WebGL2 3D studio in any browser."
+                    },
+                    {
+                        "q": "Is BoopMate safe to install and how does privacy work between the app and website?",
+                        "a": "The native macOS app runs 100% locally with zero keylogging and publishes a verifiable SHA-256 DMG checksum. Website visits use minimal privacy-minded analytics and Stripe for order processing, while optional BYOK AI prompts only go to the provider you choose. Read the full breakdown at boopmate.com/is-boopmate-safe."
+                    },
+                    {
+                        "q": "Does BoopMate support multiple displays, click-through mode, and personal multi-Mac use?",
+                        "a": "Yes. You can position BoopMate freely across connected displays, toggle Notch Dock or click-through overlay controls from the menu bar, and use your personal BOOP-PRO license key across Apple Silicon Macs you personally own."
                     }
                 ]
             },
@@ -1154,7 +1180,7 @@ Classic desktop walkers wander across windows independently of what you are doin
 Any macOS desktop pet that animates across Cursor, Xcode, Notion, or Slack requires macOS **Input Monitoring** permission. Never grant that permission to closed cloud-synced apps with vague privacy policies. BoopMate handles every key event strictly in volatile local memory to drive 3D paws and aggregate daily tap counts—zero typed characters or passwords ever leave your Mac. See the full [BoopMate Privacy Policy](/privacy).
 
 ### 3. Rituals That Actually Help You Focus
-The best desktop companions combine delight with gentle focus habits. BoopMate pairs its 3D figurine with an articulated **3D Wooden Fish** (tapping for `+1 Karma` or `Bug -1`), five local **ASMR mechanical switch sound packs** (Creamy Thock, Mahjong Tile, Bubble Pop, Kalimba, Vintage Typewriter), a Study-With-Me Pomodoro timer, four offline ambient soundscapes, and shareable 1200×760 Daily Report Cards.
+The best desktop companions combine delight with gentle focus habits. BoopMate pairs its 3D figurine with an articulated **3D Wooden Fish** (tapping for `+1 Karma` or `Bug -1`), five local **ASMR mechanical switch sound packs** (Creamy Thock, Bubble Pop, Vintage Typewriter, Starlight Kalimba, and Zen Woodblock), a Study-With-Me Pomodoro timer, four offline ambient soundscapes, and shareable 1200×760 Daily Report Cards.
 
 ## Try Live in Your Browser Before Installing
 
@@ -1185,7 +1211,7 @@ Ready to put a real native companion on your Mac? Follow our 2-minute [How to Ge
                     },
                     {
                         "q": "Can I mute the ASMR mechanical keyboard sounds while keeping visual typing sync?",
-                        "a": "Yes. Audio is completely independent from 3D paw animation. You can mute key sounds anytime or switch between Creamy Thock, Mahjong Tile, Bubble Pop, Kalimba, and Typewriter packs."
+                        "a": "Yes. Audio is completely independent from 3D paw animation. You can mute key sounds anytime or switch between Creamy Thock, Bubble Pop, Vintage Typewriter, Starlight Kalimba, and Zen Woodblock packs."
                     }
                 ]
             },
@@ -1207,10 +1233,10 @@ Most Bongo Cat clones map every single key on your keyboard to just two static f
 Even if you type on a quiet MacBook butterfly or scissor keyboard, BoopMate's low-latency local audio engine can pair every real keystroke with studio-crafted acoustic feedback:
 
 - **Creamy Thock (Free):** Deep, cushioned linear mechanical switch thock tuned for long coding sessions.
-- **Mahjong Tile (Pro):** Crisp ivory tile clacks with warm midrange resonance.
-- **Bubble Pop (Pro):** Light, playful studio pops ideal for journaling and chat.
-- **Kalimba (Pro):** Pentatonic wooden thumb-piano notes that turn typing bursts into gentle melodies.
-- **Vintage Typewriter (Pro):** Classic mechanical carriage clicks without waking the whole room.
+- **Bubble Pop (Pro):** Light, playful water-drop pops ideal for journaling and chat.
+- **Vintage Typewriter (Pro):** Classic mechanical keybar clicks without waking the whole room.
+- **Starlight Kalimba (Pro):** C-major pentatonic thumb-piano notes that turn typing bursts into gentle melodies.
+- **Zen Woodblock (Pro):** Crisp Wooden Fish percussive clicks synced directly to your keystrokes.
 
 Prefer total silence in an office or library? Toggle audio off with one click—your 3D companion keeps typing silently at 60 FPS.
 
@@ -1307,6 +1333,134 @@ Now make your desktop pet fit your exact Mac workflow:
 - **Try Pro Free for 7 Days:** Open BoopMate Studio → **Pro Membership** to start an in-app 7-day Pro trial (no credit card required), or view permanent Monthly, Yearly, and Lifetime options on [BoopMate Pricing](/pricing).
 
 Still deciding between native 3D companions, Shimeji, and browser overlays? Check our side-by-side [Best Desktop Pets for Mac (2026) guide](/best-desktop-pets-for-mac).
+"""
+        },
+        {
+            "path": "/boopmate-vs-bongo-cat",
+            "kind": "page",
+            "title": "BoopMate vs Bongo Cat vs Shimeji for Mac (2026)",
+            "description": "Compare BoopMate, Bongo Cat (Steam & GitHub), Shimejiko, OpenPets, and Paw-Paw for Mac on 3D graphics, typing sync, privacy, Notch support, and pricing.",
+            "status": "ready",
+            "content": {
+                "faq": [
+                    {
+                        "q": "Is BoopMate better than Bongo Cat on Mac?",
+                        "a": "If you want a 100% free open-source 2D cat that runs on Intel and Apple Silicon Macs, GitHub Bongo Cat is a great starter. If you want native Apple Metal 3D characters, 61-key ANSI sync, MacBook Notch docking, Zoom auto-hide, ASMR packs, and a 3D Wooden Fish, BoopMate is built specifically for modern Apple Silicon Macs."
+                    },
+                    {
+                        "q": "How does BoopMate compare to Shimeji or Shimejiko on macOS?",
+                        "a": "Shimeji and Shimejiko excel at anime sprites that climb and walk across your screen. BoopMate focuses on a calm, distraction-free typing desk companion that stays anchored in your corner or MacBook Notch and reacts directly to your keyboard rhythm."
+                    },
+                    {
+                        "q": "Does BoopMate require Steam to run like Steam Bongo Cat?",
+                        "a": "No. BoopMate is a standalone 16.7 MB native macOS DMG download with no Steam launcher, no Electron wrapper, and no background store client."
+                    },
+                    {
+                        "q": "Can I use BoopMate free like OpenPets or Paw-Paw?",
+                        "a": "Yes. BoopMate Free includes 7 permanent sculpted 3D companions, 12 starter accessories, Creamy Thock audio, and Classic Sandwood Wooden Fish forever, plus a 7-day no-card Pro trial."
+                    }
+                ]
+            },
+            "body": """Searching for a **Bongo Cat alternative for Mac** or trying to decide between **BoopMate, Bongo Cat, Shimejiko, OpenPets, and Paw-Paw**? Each app solves a slightly different Mac desktop pet itch. Rather than hyping a single pick for everyone, here is an objective feature-by-feature breakdown so you can choose the companion that fits your Mac hardware and daily workflow.
+
+## Head-to-Head Comparison: BoopMate vs Bongo Cat vs Shimejiko vs OpenPets
+
+| Feature | BoopMate (v2.4.1) | Bongo Cat (GitHub / Steam) | Shimejiko (macOS Shimeji) | OpenPets / Paw-Paw |
+| --- | --- | --- | --- | --- |
+| **Visual Style** | Real-time **Apple Metal 3D** SDF figurines (16 species) | Classic **2D** illustrated cat sprite | **2D** animated walking/climbing sprites | 2D / stylized cartoon sprites |
+| **Keyboard Reaction** | **Full 61-key ANSI** mechanical keycap + mouse sync | Left/right paw tap toggle | Trackpad & click interactions | Basic typing tap / ambient reactions |
+| **Standalone App?** | Yes (`16.7 MB` native Rust + Metal DMG) | GitHub standalone or Steam client required | Standalone Mac app | Standalone / web-inspired apps |
+| **Apple Silicon & Intel** | **Apple Silicon only** (M1/M2/M3/M4, macOS 12+) | Apple Silicon + Intel (varies by fork) | Apple Silicon + Intel | Varies by app |
+| **MacBook Notch Dock** | Native Notch docking + corner anchor | Window overlay | Walks on top of Notch & windows | Corner or Notch mode |
+| **Zoom & Fullscreen Hide** | **Automatic** meeting & fullscreen auto-hide | Manual hide/quit | Manual pause | Manual or partial |
+| **Built-in Focus Tools** | 3D Wooden Fish, 5 ASMR packs, Pomodoro, Tarot, PNG reports | Tap counter / Steam hats | Desktop playground | Companion care / cosmetic unlocks |
+| **Browser Live Try-Out** | Yes — full WebGL2 3D port on `boopmate.com` | No native WebGL2 3D preview | Screenshots / video | Limited preview |
+| **Pricing** | Free (7 pets) · Pro `$3.99` / `$24.99 yr` / `$49.99` lifetime | Free (open-source or Steam + item drops) | Free + `$5.99` one-time Pro | Free + optional upgrades |
+
+## When BoopMate Is the Best Choice
+
+Choose **BoopMate** if you use an **Apple Silicon Mac (M1–M4)** and want a desktop companion built for deep coding, writing, or study sessions rather than chaotic screen-wandering sprites:
+
+- **True 3D depth instead of flat 2D loops:** All 16 companions (from Chill Capybara with a Lucky Tangerine to Kawaii Axolotl and Starlight Unicorn) are rendered live in Apple Metal with 360-degree drag-to-orbit, dynamic shadows, and adaptive 60/24 FPS pacing.
+- **Exact 61-key typing feedback:** Watch paws strike the exact region of the miniature mechanical keyboard matching your physical typing, paired with optional Creamy Thock, Bubble Pop, Vintage Typewriter, Starlight Kalimba, or Zen Woodblock ASMR packs.
+- **Professional call safety:** You never have to panic-quit your desktop pet before sharing your screen on Zoom or presenting slides—BoopMate hides automatically during meetings and fullscreen video.
+- **No Steam or Electron overhead:** Direct `16.7 MB` DMG download with verified SHA-256 checksum and zero subscription lock-in (one-time Lifetime Pass available).
+
+## When Bongo Cat, Shimejiko, or OpenPets Might Fit Better
+
+- **Pick Open-Source GitHub Bongo Cat** if you are on an **older Intel Mac (x86_64)** or strictly require an open-source client binary you can compile yourself.
+- **Pick Shimejiko** if you specifically love anime mascots climbing window borders, falling with gravity, and multiplying across your desktop.
+- **Pick Steam Bongo Cat** if you enjoy Steam inventory drops and already keep Steam running in the background while gaming.
+
+## Try BoopMate Live Before Deciding
+
+You can test BoopMate's real-time 3D engine against your own keyboard right now in the [browser WebGL2 studio](/#studio), inspect our full privacy and signing details on [Is BoopMate Safe on Mac?](/is-boopmate-safe), or download the free [macOS Apple Silicon installer](/download).
+"""
+        },
+        {
+            "path": "/is-boopmate-safe",
+            "kind": "page",
+            "title": "Is BoopMate Safe on Mac? Privacy, Signing & Permissions",
+            "description": "Is BoopMate safe to install on macOS? Clear facts on Input Monitoring privacy, password safety, Gatekeeper, SHA-256 verification, and open-repo scope.",
+            "status": "ready",
+            "content": {
+                "faq": [
+                    {
+                        "q": "Does BoopMate log or upload my keystrokes or passwords?",
+                        "a": "No. Keyboard events from macOS Input Monitoring are processed solely in volatile local memory to compute which 3D keycap to press and increment aggregate daily tap counts. Zero characters, words, or clipboard data are stored or transmitted."
+                    },
+                    {
+                        "q": "What happens when I type into a password field on macOS?",
+                        "a": "macOS automatically enables Secure Event Input in password fields (such as Keychain, Terminal sudo, 1Password, and browser password inputs), preventing third-party Input Monitoring apps from receiving those keystrokes at the OS level."
+                    },
+                    {
+                        "q": "Is the entire BoopMate macOS app open source on GitHub?",
+                        "a": "To be completely transparent: github.com/Lynsea/boopmate publicly hosts the boopmate.com website, the WebGL2 3D browser studio, and official signed macOS DMG release artifacts with SHA-256 checksums. The native Rust macOS client source code itself is proprietary."
+                    },
+                    {
+                        "q": "How do I revoke BoopMate permissions and uninstall cleanly?",
+                        "a": "Quit BoopMate from the menu bar, toggle off and remove BoopMate under System Settings -> Privacy & Security -> Input Monitoring, delete /Applications/BoopMate.app, and optionally remove ~/Library/Application Support/BoopMate."
+                    }
+                ]
+            },
+            "body": """Any time a macOS desktop pet asks for **Input Monitoring** permission—or triggers a **macOS Gatekeeper** dialog on first launch—you should verify exactly how it handles your keyboard, your privacy, and your Mac's security. This page gives straight, verifiable answers so you can evaluate **whether BoopMate is safe to install on macOS**.
+
+## 1. Clear Privacy Boundaries: Native Mac App vs Website vs Optional AI
+
+We keep three completely separate privacy boundaries so there is zero confusion:
+
+| Surface | What Runs / Is Collected | Network Activity |
+| --- | --- | --- |
+| **BoopMate Native macOS App (Default)** | 3D Metal rendering, 61-key paw sync in volatile RAM, local Fish Coins & daily tap totals | **Zero keystroke or text upload** — works 100% offline |
+| **Optional BYOK AI Pet Creator** | Only runs if you enter your own OpenAI, DeepSeek, OpenRouter, or local Ollama key | Sends **only** the short pet-style prompt you submit to your chosen provider (local parser sends zero network requests) |
+| **boopmate.com Website & Checkout** | Privacy-minded aggregate page analytics, basic browser script error diagnostics, and Stripe order metadata (`order ID`, `product`, `checkout email`) for license key delivery | Standard HTTPS website + Stripe payment processing; card details never touch our servers |
+
+Full legal details are always available in our [Privacy Policy](/privacy) and [Refund Policy](/refund).
+
+## 2. How macOS Input Monitoring & Password Protection Work
+
+macOS requires **Input Monitoring** for any app to animate alongside keystrokes inside Cursor, VS Code, Notion, Slack, or Safari.
+
+- **No text reconstruction:** BoopMate maps key-down events solely to an in-memory 61-key ANSI coordinate bitmask (for 3D paw positioning) and an aggregate daily counter. It never records sentences, window titles of private documents, or clipboard contents.
+- **OS-enforced Secure Input for passwords:** Whenever you focus a password field in Safari, Chrome, 1Password, Keychain, or Terminal `sudo`, macOS activates **Secure Event Input**, which blocks third-party Input Monitoring taps automatically at the operating system level.
+- **Completely optional:** If you prefer never to grant Input Monitoring, BoopMate still launches and runs as a 3D interactive desktop companion—you can orbit, head-boop, tap the 3D Wooden Fish, use Pomodoro timers, and play ambient soundscapes without enabling global keyboard access.
+
+## 3. Installer Integrity, Gatekeeper & Open-Repo Transparency
+
+Before running any indie macOS DMG downloaded outside the Mac App Store, follow standard Mac hygiene:
+
+1. **Download only from official URLs:** Use [boopmate.com/download](/download) or the official GitHub Release at `github.com/Lynsea/boopmate/releases/tag/v2.4.1`.
+2. **Verify the exact SHA-256 hash:** Run `shasum -a 256 ~/Downloads/BoopMate-2.4.1-macOS-arm64.dmg` in Terminal and confirm it equals `f5156d7e6d767d7e46cf2d309ebdc0ad891ac989347cc3388d72f7855d7cd489` (`17,527,977` bytes).
+3. **Never disable Gatekeeper or SIP:** If macOS asks for confirmation on an independent release, drag `BoopMate.app` to `/Applications`, then approve just that app via **System Settings → Privacy & Security → Open Anyway**. Never run `spctl --master-disable` for any desktop app.
+4. **Honest GitHub repository scope:** Our public repository at `github.com/Lynsea/boopmate` contains the official website source, the WebGL2 3D browser studio shaders, and official DMG release downloads—it does **not** claim that the native Rust macOS client binary is open-source or third-party security audited.
+
+## 4. Compatibility, Multi-Monitor & Clean Uninstall
+
+- **Supported Macs:** Apple Silicon Macs (`M1`, `M2`, `M3`, `M4` series, `arm64`) running **macOS 12.0 Monterey through macOS 15 Sequoia**. Older **Intel (x86_64) Macs are not supported** by the v2.4.1 DMG, though Intel users can freely use the [live WebGL2 browser studio](/#studio).
+- **Multi-monitor & Menu Bar Controls:** Drag your companion freely across displays, dock beneath the MacBook Notch, toggle click-through or Launch at Login from the menu bar, and rely on automatic hiding during Zoom calls and fullscreen video.
+- **Clean 30-Second Uninstall:** Quit BoopMate, move `/Applications/BoopMate.app` to Trash, remove BoopMate from **Input Monitoring**, and optionally delete `~/Library/Application Support/BoopMate`.
+
+Want to compare BoopMate with open-source Bongo Cat and Shimejiko? Read [BoopMate vs Bongo Cat vs Shimeji](/boopmate-vs-bongo-cat), or follow the [2-minute Mac installation guide](/how-to-get-a-desktop-pet-on-mac).
 """
         },
         {
@@ -1473,8 +1627,10 @@ def sync_all():
         "- Support Contact: contact@boopmate.com (https://boopmate.com/contact).\n"
         "- Guides & Comparisons:\n"
         "  - Best Desktop Pets for Mac (2026): https://boopmate.com/best-desktop-pets-for-mac\n"
+        "  - BoopMate vs Bongo Cat vs Shimeji: https://boopmate.com/boopmate-vs-bongo-cat\n"
         "  - Desktop Pet That Types With You on Mac: https://boopmate.com/desktop-pet-that-types-with-you\n"
         "  - How to Get a Desktop Pet on Mac: https://boopmate.com/how-to-get-a-desktop-pet-on-mac\n"
+        "  - Is BoopMate Safe on Mac (Privacy, Signing & Permissions): https://boopmate.com/is-boopmate-safe\n"
     )
 
     site_settings = {
