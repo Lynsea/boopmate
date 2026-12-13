@@ -1,0 +1,9 @@
+{
+  "path": "/contact",
+  "kind": "page",
+  "title": "Contact BoopMate — Support, Orders & Bug Reports",
+  "description": "Get in touch with BoopMate Studio for macOS installation help, BOOP-PRO license recovery, billing questions, or bug reports.",
+  "status": "ready",
+  "content": {},
+  "body": "## Customer Support & Licensing\n\nNeed help activating a `BOOP-PRO` license key, recovering a guest purchase, or troubleshooting macOS Input Monitoring permissions?\n\n- **Email:** [contact@boopmate.com](mailto:contact@boopmate.com)\n- **License Self-Service:** [Account & License Key Recovery](/account)\n- **Latest macOS Installer:** [Download BoopMate v2.4.1](/download)\n- **GitHub Releases & Issues:** [github.com/Lynsea/boopmate](https://github.com/Lynsea/boopmate)\n\n## What to Include for Faster Help\n\n- Your macOS version (for example, macOS 15 on Apple M3) and BoopMate version (`v2.4.1`)\n- For billing or activation inquiries: your checkout email and order reference ID from `/account` (never send card numbers)\n\nWe typically reply within 1 to 2 business days.\n"
+}

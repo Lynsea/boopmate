@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="{{ page.locale | default "en" }}">
+<head>
+  {{@head}}
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;600&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand-link" href="/" aria-label="BoopMate Home">
+        {{@icon}}
+        <span>BoopMate</span>
+      </a>
+
+      <nav class="header-nav" aria-label="Primary">
+        <a href="/#studio" class="nav-studio" data-i18n="nav.studio">Live 3D Studio</a>
+        <a href="/#cast" data-i18n="nav.cast">16 Pets</a>
+        <a href="/#ritual" data-i18n="nav.ritual">Wooden Fish</a>
+        <a href="/pricing" data-i18n="nav.pricing">Pricing</a>
+        <a href="/download" data-i18n="nav.download">Download</a>
+      </nav>
+
+      <div class="header-actions">
+        <button type="button" class="lang-btn" id="bm-lang-toggle" aria-label="Switch language">中文</button>
+        <a href="/account" class="account-pill header-desktop-only" data-gf-if-member hidden>
+          <span data-gf-member-name>Account</span>
+        </a>
+        <a href="/account" class="account-pill header-desktop-only" data-gf-if-guest data-i18n="nav.license">License Key</a>
+        <a href="/download" class="btn btn-primary btn-sm header-desktop-only" data-i18n="nav.cta">Download for Mac</a>
+        <button type="button" class="menu-toggle" id="bm-menu-toggle" aria-expanded="false" aria-controls="bm-mobile-drawer">Menu</button>
+      </div>
+    </div>
+  </header>
+
+  <div class="mobile-drawer" id="bm-mobile-drawer" hidden>
+    <nav class="mobile-drawer-links" aria-label="Mobile Navigation">
+      <a href="/#studio" data-i18n="nav.studio">Live 3D Studio</a>
+      <a href="/#cast" data-i18n="nav.cast">16 Pets</a>
+      <a href="/#ritual" data-i18n="nav.ritual">Wooden Fish</a>
+      <a href="/pricing" data-i18n="nav.pricing">Pricing</a>
+      <a href="/download" data-i18n="nav.download">Download</a>
+      <a href="/account" data-i18n="nav.license">Account &amp; License Key</a>
+    </nav>
+  </div>
+
+  <main id="main-content">
+    {{@content}}
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="brand-link" style="font-size:15px;">
+        {{@icon}}
+        <span>BoopMate</span>
+        <span style="font-weight:500;color:var(--muted);" data-i18n="footer.copy">Native Apple Metal 3D desk pets for macOS · 100% local &amp; private</span>
+      </div>
+      <div class="footer-links">
+        <a href="/download" data-i18n="nav.download">Download</a>
+        <a href="/pricing" data-i18n="nav.pricing">Pricing</a>
+        <a href="/account" data-i18n="footer.account">Account</a>
+        <a href="https://github.com/Lynsea/boopmate" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <a href="/privacy" data-i18n="footer.privacy">Privacy</a>
+        <a href="/terms" data-i18n="footer.terms">Terms</a>
+        <a href="/refund" data-i18n="footer.refund">Refunds</a>
+        <a href="/contact" data-i18n="footer.contact">Contact</a>
+      </div>
+    </div>
+  </footer>
+
+  {{@scripts}}
+</body>
+</html>

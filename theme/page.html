@@ -1,0 +1,36 @@
+{{#if page.content.markup}}
+{{{ page.content.markup }}}
+{{else}}
+<section class="page-hero">
+  <div class="container">
+    <h1>{{ page.title }}</h1>
+    {{#if page.description}}
+    <p class="lead" style="margin-top:12px;">{{ page.description }}</p>
+    {{/if}}
+  </div>
+</section>
+<section class="section" style="padding-top:16px;">
+  <div class="container">
+    <article class="prose-card">
+      {{{ page.html }}}
+    </article>
+  </div>
+</section>
+{{/if}}
+{{#if page.content.faq}}
+<section class="section section-tint">
+  <div class="container">
+    <div class="section-head">
+      <h2 data-i18n="faq.title">Frequently Asked Questions</h2>
+    </div>
+    <div class="faq-list">
+      {{#each page.content.faq as item}}
+      <details class="faq-item">
+        <summary>{{ item.q }}</summary>
+        <p>{{ item.a }}</p>
+      </details>
+      {{/each}}
+    </div>
+  </div>
+</section>
+{{/if}}

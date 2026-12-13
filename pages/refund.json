@@ -1,0 +1,9 @@
+{
+  "path": "/refund",
+  "kind": "legal",
+  "title": "BoopMate Refund Policy — Pro Licenses & Billing",
+  "description": "Clear and fair refund terms for BoopMate Pro Monthly Pass, Yearly Pro, and Lifetime macOS licenses purchased through Stripe.",
+  "status": "ready",
+  "content": {},
+  "body": "## 1. Try Free Before You Buy\n\nBoopMate offers a live WebGL2 3D interactive studio directly on [boopmate.com](/#studio), 7 free permanent companions inside the macOS app, and an in-app **7-day free Pro trial** with no credit card required so you can verify full compatibility on your Mac before purchasing.\n\n## 2. 14-Day Refund Window for Technical or Compatibility Issues\n\nIf BoopMate Pro fails to run properly on a supported Apple Silicon Mac (macOS 12.0+) or you experience a technical issue we cannot resolve, contact us within **14 days of purchase** for a full refund.\n\n## 3. Duplicate Charges & Billing Errors\n\nIf you were charged twice in error or did not receive your `BOOP-PRO` activation key after a completed Stripe checkout, email us right away with your order ID (starting with `o`) and checkout email. We will either deliver your license key immediately or refund any duplicate charge in full.\n\n## 4. How to Request a Refund\n\nSend your request to [contact@boopmate.com](mailto:contact@boopmate.com) with:\n\n1. Your checkout email address\n2. Your BoopMate order ID (visible on [Account & License Keys](/account))\n3. A brief note describing the issue\n\nDo not include full card numbers or CVC codes. Approved refunds are returned to your original payment method via Stripe; processing typically takes 5 to 10 business days depending on your bank. Statutory consumer rights in your jurisdiction remain unaffected.\n"
+}

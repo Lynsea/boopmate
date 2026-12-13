@@ -1,0 +1,9 @@
+{
+  "path": "/terms",
+  "kind": "legal",
+  "title": "BoopMate Terms of Service & Software License",
+  "description": "Terms governing use of boopmate.com, the BoopMate macOS desktop application, and BoopMate Pro license keys.",
+  "status": "ready",
+  "content": {},
+  "body": "## 1. Acceptance of Terms\n\nBy downloading BoopMate for macOS or using boopmate.com, you agree to these Terms of Service. If you do not agree, do not install the application or purchase a license.\n\n## 2. Software License Grant\n\n- **Free Edition:** BoopMate Studio grants you a personal, non-exclusive, revocable license to install and use the free features of BoopMate on Apple Silicon Macs you own or control.\n- **BoopMate Pro License Keys:** Purchasing Monthly Pass, Yearly Pro, or Lifetime Pro grants you a personal license to activate Pro features in BoopMate using your issued `BOOP-MON`, `BOOP-PRO`, or `BOOP-LIFE` key. You may not resell, publicly redistribute, or reverse-engineer license keys.\n\n## 3. Pricing, Billing & Taxes\n\nPrices shown on [boopmate.com/pricing](/pricing) are listed in USD. All checkout transactions are handled by Stripe. Applicable sales tax or VAT, if any, is calculated and displayed before payment confirmation.\n\n## 4. Refunds\n\nRefund eligibility and procedures are described in full in our [Refund Policy](/refund).\n\n## 5. Third-Party Notices & Disclaimer\n\nBoopMate includes open-source components documented in `THIRD_PARTY_NOTICES.txt` distributed inside the macOS application bundle and DMG. The software is provided \"as is\" without warranties beyond those required by applicable consumer law.\n\n## 6. Contact\n\nQuestions regarding these terms may be sent to [contact@boopmate.com](mailto:contact@boopmate.com).\n"
+}
